@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f8fa">
+  <meta name="description" content="Không gian học và ôn thi Lập trình hướng đối tượng Java, từ lớp và đối tượng đến thiết kế chương trình.">
+  <title>OOP Study · Học chắc Java</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#home" aria-label="OOP Study, trang chủ">
+        <span class="brand-mark" aria-hidden="true">O</span>
+        <span><strong>oop study</strong><small>TDTU · JAVA</small></span>
+      </a>
+      <div class="side-label">KHÔNG GIAN HỌC</div>
+      <nav class="nav-list" aria-label="Điều hướng chính">
+        <button class="nav-item active" data-page="home"><span class="nav-icon">⌂</span> Tổng quan</button>
+        <button class="nav-item" data-page="learn"><span class="nav-icon">▤</span> Học tập <span class="nav-count">10</span></button>
+        <button class="nav-item" data-page="practice"><span class="nav-icon">✳</span> Luyện tập</button>
+        <button class="nav-item" data-page="assignments"><span class="nav-icon">⌘</span> Bài tập</button>
+        <button class="nav-item" data-page="library"><span class="nav-icon">▣</span> Thư viện</button>
+        <button class="nav-item" data-page="exams"><span class="nav-icon">◷</span> Bộ đề</button>
+        <button class="nav-item" data-page="reports"><span class="nav-icon">▥</span> Báo cáo</button>
+      </nav>
+      <div class="sidebar-spacer"></div>
+      <div class="side-note"><span class="status-dot"></span><span><strong>Tiến độ được giữ an toàn</strong><small id="sync-status">Đang lưu trên thiết bị này</small></span></div>
+      <button class="nav-item" data-page="settings"><span class="nav-icon">⚙</span> Cài đặt</button>
+      <div class="profile-row"><div class="avatar">SV</div><div><strong id="profile-name">Người học</strong><small id="profile-email">Chưa đăng nhập</small></div><button class="icon-button profile-action" id="auth-button" aria-label="Đăng nhập">↗</button></div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <button class="icon-button mobile-menu" id="menu-button" aria-label="Mở điều hướng">☰</button>
+        <div class="breadcrumb">Học phần <span>/</span> <strong id="crumb-current">Tổng quan</strong></div>
+        <div class="top-actions"><span class="today-label" id="today-label"></span><button class="icon-button theme-button" id="theme-toggle" aria-label="Đổi giao diện sáng tối">◐</button></div>
+      </header>
+      <div id="page-root" class="page-root" tabindex="-1"></div>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <dialog id="auth-dialog" class="modal">
+    <form method="dialog" class="modal-top"><div><span class="eyebrow">TÀI KHOẢN HỌC TẬP</span><h2 id="auth-title">Đăng nhập để đồng bộ</h2></div><button class="icon-button" aria-label="Đóng">×</button></form>
+    <div class="modal-body"><p class="muted">Tiến độ trên thiết bị này vẫn được giữ. Đăng nhập để mở dữ liệu cá nhân trên thiết bị khác.</p><label class="field-label" for="auth-email">Email trường hoặc email cá nhân</label><input class="text-input" type="email" id="auth-email" autocomplete="email" placeholder="tenban@email.com"><label class="field-label" for="auth-password">Mật khẩu</label><input class="text-input" type="password" id="auth-password" autocomplete="current-password" placeholder="Ít nhất 8 ký tự"><p class="form-error" id="auth-error"></p><button class="button primary full" id="auth-submit" type="button">Đăng nhập</button><button class="text-button full" id="auth-switch" type="button">Chưa có tài khoản? Tạo tài khoản</button></div>
+  </dialog>
+</body>
+</html>
