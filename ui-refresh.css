@@ -90,6 +90,10 @@ body { min-width: 320px; touch-action: manipulation; -webkit-tap-highlight-color
 .text-input, .select-input { font-size: 14px; min-height: 42px; }
 .setting-row { min-height: 52px; }
 .toggle { min-width: 44px; min-height: 28px; }
+.button, .filter-chip { min-height: 44px; }
+.button.small { min-height: 44px; }
+.icon-button { min-width: 44px; min-height: 44px; }
+.toggle { min-width: 48px; min-height: 32px; }
 .bar-col, .stat-value, .chapter-percent, .report-metric strong { font-variant-numeric: tabular-nums; }
 .empty-state { line-height: 1.7; }
 body.dark {
@@ -125,6 +129,10 @@ body.dark .chapter-card:hover, body.dark .practice-card:hover, body.dark .exam-c
   .continue-card { align-items: flex-start; flex-wrap: wrap; }
   .continue-action { margin-left: 58px; }
   .quiz-controls { flex-wrap: wrap; }
+}
+@media (max-width: 760px) {
+  .sidebar:not(.open) { visibility: hidden; pointer-events: none; }
+  .sidebar.open { visibility: visible; pointer-events: auto; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
